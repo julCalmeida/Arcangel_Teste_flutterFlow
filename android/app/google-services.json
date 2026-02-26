@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "688088969940",
+    "project_id": "arcangel-t9b7na",
+    "storage_bucket": "arcangel-t9b7na.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688088969940:android:c855bf4bcb5e33c7cbc141",
+        "android_client_info": {
+          "package_name": "com.mycompany.arcangel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8PpLLXiGaRmgqEmHA7k0fFBddK0-xMFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
